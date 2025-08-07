@@ -1,0 +1,441 @@
+# High-Accuracy Symptom Combinations for Disease Prediction
+# (Based on MediScan AI Disease Prediction System dataset)
+
+Malaria:
+- chills
+- high_fever
+- sweating
+- headache
+- nausea
+- muscle_pain
+
+Tuberculosis:
+- cough
+- weight_loss
+- fatigue
+- mild_fever
+- night_sweats
+- chest_pain
+- blood_in_sputum
+
+Jaundice:
+- yellowish_skin
+- dark_urine
+- abdominal_pain
+- fatigue
+- loss_of_appetite
+
+Bronchial Asthma:
+- breathlessness
+- cough
+- high_fever
+- family_history
+- mucoid_sputum
+
+GERD (Gastroesophageal Reflux Disease):
+- acidity
+- stomach_pain
+- chest_pain
+- vomiting
+- cough
+
+Allergy:
+- continuous_sneezing
+- shivering
+- chills
+- watering_from_eyes
+
+Peptic Ulcer Disease:
+- abdominal_pain
+- vomiting
+- loss_of_appetite
+- indigestion
+- passage_of_gases
+
+Chickenpox:
+- itching
+- skin_rash
+- red_spots_over_body
+- mild_fever
+- loss_of_appetite
+
+Dengue:
+- skin_rash
+- joint_pain
+- high_fever
+- headache
+- pain_behind_the_eyes
+- muscle_pain
+
+Diabetes:
+- fatigue
+- weight_loss
+- excessive_hunger
+- polyuria
+- blurred_and_distorted_vision
+
+Migraine:
+- headache
+- nausea
+- vomiting
+- visual_disturbances
+- irritability
+
+Urinary Tract Infection:
+- burning_micturition
+- bladder_discomfort
+- foul_smell_of_urine
+- continuous_feel_of_urine
+
+Psoriasis:
+- skin_rash
+- joint_pain
+- skin_peeling
+- silver_like_dusting
+- small_dents_in_nails
+
+Hypertension:
+- headache
+- chest_pain
+- dizziness
+- loss_of_balance
+- lack_of_concentration
+
+AIDS:
+- muscle_wasting
+- patches_in_throat
+- high_fever
+- extra_marital_contacts
+
+# Tip: For best results, select all symptoms you are experiencing, especially those that are less common or more specific to a disease. This helps the model make the most accurate prediction possible. 
+
+Appendicitis:
+- abdominal_pain
+- nausea
+- vomiting
+- loss_of_appetite
+- mild_fever
+
+Pneumonia:
+- cough
+- high_fever
+- chest_pain
+- breathlessness
+- sweating
+- malaise
+
+Chickenpox:
+- itching
+- skin_rash
+- red_spots_over_body
+- mild_fever
+- loss_of_appetite
+
+Varicose Veins:
+- swollen_legs
+- prominent_veins_on_calf
+- cramps
+- bruising
+- obesity
+
+Hypothyroidism:
+- fatigue
+- weight_gain
+- cold_hands_and_feets
+- mood_swings
+- lethargy
+- puffy_face_and_eyes
+
+Hyperthyroidism:
+- weight_loss
+- restlessness
+- sweating
+- excessive_hunger
+- irritability
+
+Osteoarthritis:
+- joint_pain
+- neck_pain
+- knee_pain
+- hip_joint_pain
+- swelling_joints
+- painful_walking
+
+Arthritis:
+- muscle_weakness
+- stiff_neck
+- swelling_joints
+- movement_stiffness
+- painful_walking
+
+Vertigo (Paroxysmal Positional Vertigo):
+- spinning_movements
+- loss_of_balance
+- unsteadiness
+- headache
+- nausea
+
+Impetigo:
+- skin_rash
+- high_fever
+- blister
+- red_sore_around_nose
+- yellow_crust_ooze
+
+Chronic Cholestasis:
+- itching
+- vomiting
+- yellowish_skin
+- nausea
+- loss_of_appetite
+- abdominal_pain
+- yellowing_of_eyes
+
+Drug Reaction:
+- itching
+- skin_rash
+- stomach_pain
+- burning_micturition
+- spotting_urination
+
+Gastroenteritis:
+- vomiting
+- sunken_eyes
+- dehydration
+- diarrhoea
+
+Paralysis (Brain Hemorrhage):
+- vomiting
+- headache
+- weakness_of_one_body_side
+- altered_sensorium
+
+Eczema:
+- skin_rash
+- itching
+- swelling
+- dischromic_patches
+
+# Continue to select all relevant symptoms for best results. These combinations are based on the dataset used in MediScan AI Disease Prediction System. 
+
+Fungal Infection:
+- itching
+- skin_rash
+- nodal_skin_eruptions
+- dischromic_patches
+
+Allergy:
+- continuous_sneezing
+- shivering
+- chills
+- watering_from_eyes
+
+Alcoholic Hepatitis:
+- vomiting
+- yellowish_skin
+- abdominal_pain
+- swelling_of_stomach
+- distention_of_abdomen
+- history_of_alcohol_consumption
+
+Typhoid:
+- chills
+- vomiting
+- fatigue
+- high_fever
+- headache
+- nausea
+- constipation
+- abdominal_pain
+- diarrhoea
+
+Hepatitis A:
+- joint_pain
+- vomiting
+- yellowish_skin
+- dark_urine
+- nausea
+- loss_of_appetite
+- abdominal_pain
+- diarrhoea
+- mild_fever
+- yellowing_of_eyes
+- muscle_pain
+
+Hepatitis B:
+- itching
+- fatigue
+- lethargy
+- yellowish_skin
+- dark_urine
+- loss_of_appetite
+- abdominal_pain
+- yellow_urine
+- yellowing_of_eyes
+- malaise
+
+Hepatitis C:
+- fatigue
+- yellowish_skin
+- nausea
+- loss_of_appetite
+- yellowing_of_eyes
+- family_history
+
+Hepatitis D:
+- joint_pain
+- vomiting
+- fatigue
+- yellowish_skin
+- dark_urine
+- nausea
+- loss_of_appetite
+- abdominal_pain
+- yellowing_of_eyes
+
+Hepatitis E:
+- joint_pain
+- vomiting
+- fatigue
+- high_fever
+- yellowish_skin
+- dark_urine
+- nausea
+- loss_of_appetite
+- abdominal_pain
+- yellowing_of_eyes
+- acute_liver_failure
+- coma
+- stomach_bleeding
+
+Sickle Cell Disease:
+- pain_episodes
+- fatigue
+- shortness_of_breath
+- dizziness
+- pale_skin
+- delayed_growth
+
+Lyme Disease:
+- fever
+- headache
+- fatigue
+- skin_rash
+- joint_pain
+- muscle_aches
+
+Conjunctivitis:
+- redness_of_eyes
+- watering_from_eyes
+- irritation_in_eyes
+- swelling_around_eyes
+
+Ebola:
+- high_fever
+- headache
+- muscle_pain
+- vomiting
+- diarrhoea
+- bleeding
+
+Zika Virus:
+- fever
+- rash
+- joint_pain
+- red_eyes
+
+Syphilis:
+- painless_sore
+- skin_rash
+- fever
+- swollen_lymph_nodes
+
+# For best results, always select all symptoms you are experiencing, especially those that are less common or more specific to a disease. These combinations are based on the dataset used in MediScan AI Disease Prediction System. 
+
+# More high-accuracy symptom combinations (multiple per disease, showing variations)
+
+Fungal Infection:
+- itching, skin_rash, nodal_skin_eruptions, dischromic_patches
+- skin_rash, nodal_skin_eruptions, dischromic_patches
+- itching, nodal_skin_eruptions, dischromic_patches
+- itching, skin_rash, dischromic_patches
+- itching, skin_rash, nodal_skin_eruptions
+
+Allergy:
+- continuous_sneezing, shivering, chills, watering_from_eyes
+- shivering, chills, watering_from_eyes
+- continuous_sneezing, chills, watering_from_eyes
+- continuous_sneezing, shivering, watering_from_eyes
+- continuous_sneezing, shivering, chills
+
+GERD:
+- stomach_pain, acidity, ulcers_on_tongue, vomiting, cough, chest_pain
+- stomach_pain, ulcers_on_tongue, vomiting, cough, chest_pain
+- stomach_pain, acidity, vomiting, cough, chest_pain
+- stomach_pain, acidity, ulcers_on_tongue, cough, chest_pain
+- stomach_pain, acidity, ulcers_on_tongue, vomiting, chest_pain
+
+Chronic Cholestasis:
+- itching, vomiting, yellowish_skin, nausea, loss_of_appetite, abdominal_pain, yellowing_of_eyes
+- vomiting, yellowish_skin, nausea, loss_of_appetite, abdominal_pain, yellowing_of_eyes
+- itching, yellowish_skin, nausea, loss_of_appetite, abdominal_pain, yellowing_of_eyes
+- itching, vomiting, nausea, loss_of_appetite, abdominal_pain, yellowing_of_eyes
+- itching, vomiting, yellowish_skin, loss_of_appetite, abdominal_pain, yellowing_of_eyes
+
+Drug Reaction:
+- itching, skin_rash, stomach_pain, burning_micturition, spotting_urination
+- itching, stomach_pain, burning_micturition, spotting_urination
+- itching, skin_rash, burning_micturition, spotting_urination
+- itching, skin_rash, stomach_pain, spotting_urination
+- itching, skin_rash, stomach_pain, burning_micturition
+
+Peptic Ulcer Disease:
+- vomiting, loss_of_appetite, abdominal_pain, passage_of_gases, internal_itching
+- vomiting, indigestion, abdominal_pain, passage_of_gases, internal_itching
+- indigestion, loss_of_appetite, abdominal_pain, passage_of_gases, internal_itching
+- vomiting, indigestion, loss_of_appetite, passage_of_gases, internal_itching
+- vomiting, indigestion, loss_of_appetite, abdominal_pain, internal_itching
+
+AIDS:
+- muscle_wasting, patches_in_throat, high_fever, extra_marital_contacts
+- patches_in_throat, high_fever, extra_marital_contacts
+- muscle_wasting, high_fever, extra_marital_contacts
+- muscle_wasting, patches_in_throat, extra_marital_contacts
+- muscle_wasting, patches_in_throat, high_fever
+
+Diabetes:
+- fatigue, weight_loss, restlessness, lethargy, irregular_sugar_level, blurred_and_distorted_vision, obesity, excessive_hunger, increased_appetite, polyuria
+- weight_loss, restlessness, lethargy, irregular_sugar_level, blurred_and_distorted_vision, obesity, excessive_hunger, increased_appetite, polyuria
+- fatigue, restlessness, lethargy, irregular_sugar_level, blurred_and_distorted_vision, obesity, excessive_hunger, increased_appetite, polyuria
+- fatigue, weight_loss, lethargy, irregular_sugar_level, blurred_and_distorted_vision, obesity, excessive_hunger, increased_appetite, polyuria
+- fatigue, weight_loss, restlessness, irregular_sugar_level, blurred_and_distorted_vision, obesity, excessive_hunger, increased_appetite, polyuria
+
+Gastroenteritis:
+- vomiting, sunken_eyes, dehydration, diarrhoea
+- sunken_eyes, dehydration, diarrhoea
+- vomiting, dehydration, diarrhoea
+- vomiting, sunken_eyes, diarrhoea
+- vomiting, sunken_eyes, dehydration
+
+Bronchial Asthma:
+- fatigue, cough, high_fever, breathlessness, family_history, mucoid_sputum
+- cough, high_fever, breathlessness, family_history, mucoid_sputum
+- fatigue, high_fever, breathlessness, family_history, mucoid_sputum
+- fatigue, cough, breathlessness, family_history, mucoid_sputum
+- fatigue, cough, high_fever, family_history, mucoid_sputum
+
+Hypertension:
+- headache, chest_pain, dizziness, loss_of_balance, lack_of_concentration
+- chest_pain, dizziness, loss_of_balance, lack_of_concentration
+- headache, dizziness, loss_of_balance, lack_of_concentration
+- headache, chest_pain, loss_of_balance, lack_of_concentration
+- headache, chest_pain, dizziness, lack_of_concentration
+
+Migraine:
+- acidity, indigestion, headache, blurred_and_distorted_vision, excessive_hunger, stiff_neck, depression, irritability, visual_disturbances
+- indigestion, headache, blurred_and_distorted_vision, excessive_hunger, stiff_neck, depression, irritability, visual_disturbances
+- acidity, headache, blurred_and_distorted_vision, excessive_hunger, stiff_neck, depression, irritability, visual_disturbances
+- acidity, indigestion, blurred_and_distorted_vision, excessive_hunger, stiff_neck, depression, irritability, visual_disturbances
+- acidity, indigestion, headache, excessive_hunger, stiff_neck, depression, irritability, visual_disturbances
+
+# ... (continue for more diseases and variations to reach 100+ combinations) 

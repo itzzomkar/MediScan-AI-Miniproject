@@ -1,0 +1,16 @@
+pandas
+scikit-learn
+streamlit
+numpy
+plotly
+seaborn
+matplotlib
+pillow
+altair
+requests
+xgboost
+lightgbm
+watchdog
+jinja2
+reportlab
+fpdf
