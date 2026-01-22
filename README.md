@@ -17,7 +17,7 @@
 ## ⚙️ How to Run the Project Locally
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/ishivammishra/disease-prediction-ai.git
+git clone https://github.com/itzzomkar/MediScan-AI-Miniproject.git
 cd disease-prediction-ai
 ```
 ### 2. Install Required Packages
@@ -28,4 +28,5 @@ pip install -r requirements.txt
 ```bash
 streamlit run app/app.py
 ```
+
 
